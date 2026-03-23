@@ -1,0 +1,5 @@
+"entrypoints": {
+  "client": [
+    "com.example.cartpvphelper.CartPvpHelperMod"
+  ]
+}
