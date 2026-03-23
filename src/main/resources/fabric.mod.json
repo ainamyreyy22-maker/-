@@ -1,4 +1,16 @@
-"entrypoints": {
+{
+  "schemaVersion": 1,
+  "id": "cartpvphelper",
+  "version": "1.0.0",
+  "name": "CartPvpHelper",
+  "description": "Helper for CartPvP",
+  "authors": [
+    "User"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
     "client": [
       "com.example.cartpvphelper.CartPvpHelperMod"
     ]
@@ -9,3 +21,4 @@
     "java": ">=21",
     "fabric-api": "*"
   }
+}
